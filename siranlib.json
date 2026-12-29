@@ -1,0 +1,9 @@
+{
+  "prefix": "painter",
+  "pinyin": false,
+  "services": true,
+  "modules": [
+    "widgets",
+    "records"
+  ]
+}
